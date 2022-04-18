@@ -1,0 +1,60 @@
+@charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    height: 150px;
+    min-width: 800px;
+    background-color: aqua;
+    margin: 0px 4px;
+}
+nav{
+    width: 150px;
+    height: 700px;
+    background-color: black;
+    float: left;
+    margin: 4px;
+}
+nav>a{
+    text-decoration: none;
+    color: white;
+    margin: 0px 21px;
+}
+a:hover{
+    color: yellow;
+    border-radius: 3px;
+    
+}
+.main{
+    background-color: crimson;
+    width: 82.5%;
+    height: 700px;
+    float: left;
+    margin: 4px;
+}
+p{
+    margin: 26px;
+    text-indent: 16px;
+}
+/*article{
+    background-color: blue;
+    height: 700px;
+    margin: 4px;
+    padding: 5px;  
+}*/
+aside{
+    background-color: brown;
+    height: 700px;
+    width:150px;
+    float: right;
+    margin: 4px;
+}
+footer{
+    background-color: black;
+    margin: 4px;
+    height: 100px;
+    clear:both;
+}
